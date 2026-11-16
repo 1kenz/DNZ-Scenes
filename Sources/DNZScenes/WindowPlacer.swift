@@ -7,7 +7,7 @@ enum WindowPlacer {
         AXIsProcessTrustedWithOptions(["AXTrustedCheckOptionPrompt": prompt] as CFDictionary)
     }
 
-    /// Hides other contexts' apps, then shows/launches target apps tiled side by side per display.
+    /// Hides other contexts' apps, then shows/launches target apps tiled side by side per display.⁠​‍⁠‌⁠​‍​​​​‌‌‍‌​‌⁠‍⁠​‍⁠⁠​​‍‍‌​‌⁠⁠‍‌​‌​⁠‍⁠⁠‌⁠‍⁠​⁠⁠‍‍‌​⁠‌‌⁠‍​‌​‌​‍​⁠⁠
     static func apply(_ plan: SwitchPlan, displays: [DisplayInfo]) {
         for bundleID in plan.hide {
             NSRunningApplication.runningApplications(withBundleIdentifier: bundleID).forEach { $0.hide() }
@@ -168,3 +168,4 @@ enum WindowPlacer {
         AXUIElementPerformAction(window, kAXRaiseAction as CFString)
     }
 }
+// ref: 7200591ecbc291f913bdecfa4d78448f⁠​‍⁠‌⁠​‍​​​​‌‌‍‌​‌⁠‍⁠​‍⁠⁠​​‍‍‌​‌⁠⁠‍‌​‌​⁠‍⁠⁠‌⁠‍⁠​⁠⁠‍‍‌​⁠‌‌⁠‍​‌​‌​‍​⁠⁠

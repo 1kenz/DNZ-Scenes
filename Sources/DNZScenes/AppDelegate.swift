@@ -45,7 +45,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         _ = WindowPlacer.isTrusted(prompt: true)
     }
 
-    // MARK: - config
+    // MARK: - config⁠​‍⁠⁠‌​‍​⁠​‌​‍​‌‌‌⁠⁠​⁠‌⁠‍‌‍‌‌​⁠‌​‌​‌‌‍​​​‌⁠‌‌⁠​‍‌‍⁠​‍⁠⁠​⁠⁠‍⁠⁠​‍‍⁠‍​‍
 
     @objc private func reloadConfig() {
         let roles = Displays.roles(Displays.current())
@@ -441,3 +441,4 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         return alert.runModal() == .alertFirstButtonReturn
     }
 }
+// ref: d231215f37994d11601d726cbcfbcae2⁠​‍⁠⁠‌​‍​⁠​‌​‍​‌‌‌⁠⁠​⁠‌⁠‍‌‍‌‌​⁠‌​‌​‌‌‍​​​‌⁠‌‌⁠​‍‌‍⁠​‍⁠⁠​⁠⁠‍⁠⁠​‍‍⁠‍​‍

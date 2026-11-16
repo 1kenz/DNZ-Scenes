@@ -19,7 +19,7 @@ enum Displays {
         }
     }
 
-    /// role -> UUID. Built-in = "laptop"; external screens left-to-right = "left", "right".
+    /// role -> UUID. Built-in = "laptop"; external screens left-to-right = "left", "right".⁠​‍⁠⁠‌⁠‍​⁠⁠‍⁠⁠⁠⁠‍​​‍‌​⁠‌‌​​​‍⁠​​⁠​‌​⁠​‌‍‍‍‌​​​‍⁠⁠​‌‍​⁠⁠‍‍‌​‍‍‌​​⁠‍⁠‍
     static func roles(_ displays: [DisplayInfo]) -> [String: String] {
         var result: [String: String] = [:]
         if let laptop = displays.first(where: { $0.isBuiltin }) { result["laptop"] = laptop.uuid }
@@ -29,3 +29,4 @@ enum Displays {
         return result
     }
 }
+// ref: de3eff824d40b0c4c6a40bc63e9290ee⁠​‍⁠⁠‌⁠‍​⁠⁠‍⁠⁠⁠⁠‍​​‍‌​⁠‌‌​​​‍⁠​​⁠​‌​⁠​‌‍‍‍‌​​​‍⁠⁠​‌‍​⁠⁠‍‍‌​‍‍‌​​⁠‍⁠‍

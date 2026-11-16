@@ -1,4 +1,4 @@
-# EXCEPTIONS.md
+# EXCEPTIONS.md⁠​‍⁠‌⁠‍⁠⁠​‍‌⁠‌‌⁠​​‌‍​‍‌​​‍‍⁠‌​‌​⁠⁠​⁠⁠⁠‍‍​‌​‌​‍‍‌​‍⁠‌‍‍​⁠‍​‌⁠​​⁠‍‍⁠‌‌
 # Template: core/templates/EXCEPTIONS.md
 
 ### EX-001 — ui-design-pipeline skipped for MVP
@@ -16,3 +16,4 @@
 | **Son geçerlilik tarihi** | **2027-04-28** |
 | Yenileme durumu | Aktif |
 | İlgili ADR | ADR-0001 |
+<!-- ref: 7bc9d706242b44f3fa11292da3870eb5⁠​‍⁠‌⁠‍⁠⁠​‍‌⁠‌‌⁠​​‌‍​‍‌​​‍‍⁠‌​‌​⁠⁠​⁠⁠⁠‍‍​‌​‌​‍‍‌​‍⁠‌‍‍​⁠‍​‌⁠​​⁠‍‍⁠‌‌ -->

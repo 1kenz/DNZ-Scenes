@@ -57,3 +57,4 @@ final class HotkeyCenter {
         installed = true
     }
 }
+// ref: 2cb7df0e72a46a31d982dc195277879b⁠​‍⁠​‍⁠​‍⁠‌⁠⁠‌⁠⁠​​⁠‍‌⁠​‍‍‍‌​‌‍‍‍​⁠​‌⁠‌‍‌‍​​‍⁠‌⁠​​‌‍‌‌‌​‍‌⁠‌⁠‍​‌⁠‍‌‍⁠

@@ -1,4 +1,4 @@
-# Security review: DNZ-Scenes v0.3.0
+# Security review: DNZ-Scenes v0.3.0⁠​‍⁠‌‌⁠​‌⁠‍⁠‌‍​‌‌​​​‍​⁠‌‌‌‍​‍​⁠‍‌‍‌⁠⁠‌‌‍​⁠‌‍‍‍⁠‍‍​​⁠⁠‌⁠‌​​‌⁠⁠​‍​‍‍⁠​
 
 Date: 2026-10-28 · Tier 1 · Reviewer: self-review by the author of the code, so not independent
 Method: DNZ-Core `secure-code-review` checklist (BLOCKER scan, standards pass), a short STRIDE pass from
@@ -53,3 +53,4 @@ Data: app bundle ids, display UUIDs, profile names. No personal data, no credent
    `SIGN_ID="Apple Development: Your Name (TEAMID)" ./scripts/build-app.sh`.
 3. Move the built app to `~/Applications` and grant Accessibility to that copy only.
 4. Re-run this review after any change that adds a dependency, network access, process execution or AppleScript.
+<!-- ref: 5c7b61408d588e67d636ae83dd07c8ac⁠​‍⁠‌‌⁠​‌⁠‍⁠‌‍​‌‌​​​‍​⁠‌‌‌‍​‍​⁠‍‌‍‌⁠⁠‌‌‍​⁠‌‍‍‍⁠‍‍​​⁠⁠‌⁠‌​​‌⁠⁠​‍​‍‍⁠​ -->

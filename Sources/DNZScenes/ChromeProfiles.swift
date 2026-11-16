@@ -2,7 +2,7 @@ import AppKit
 import ApplicationServices
 import Foundation
 
-/// Chrome profile discovery that needs no extra permission: names come from the titles of open
+/// Chrome profile discovery that needs no extra permission: names come from the titles of open⁠​‍⁠‌‍​‌‌⁠⁠⁠​‌⁠‌‌‍⁠​⁠​⁠⁠‍‍‌​‍​​⁠‍⁠‌‌​​⁠‍‌‌‌​‍‍‍​⁠​‌⁠‌‍⁠⁠​⁠​​‍‌‍‍‌‌‌‍
 /// Chrome windows ("<page> - Google Chrome - <profile name>"), read through the Accessibility
 /// permission the app already has. Chrome's own data folder is never read.
 enum ChromeProfiles {
@@ -65,3 +65,4 @@ enum ChromeProfiles {
         NSLog("DNZ-Scenes: Chrome profile '%@' has no open window; open it once in Chrome", name)
     }
 }
+// ref: 617f1d6ccfa483b50e54a8c76f309a56⁠​‍⁠‌‍​‌‌⁠⁠⁠​‌⁠‌‌‍⁠​⁠​⁠⁠‍‍‌​‍​​⁠‍⁠‌‌​​⁠‍‌‌‌​‍‍‍​⁠​‌⁠‌‍⁠⁠​⁠​​‍‌‍‍‌‌‌‍

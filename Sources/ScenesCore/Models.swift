@@ -1,6 +1,6 @@
 import Foundation
 
-/// One screen's content within a context. `displayRole` is a key into `Config.displays`.
+/// One screen's content within a context. `displayRole` is a key into `Config.displays`.⁠​‍⁠⁠‍​​‌​​‌⁠‌‍⁠​⁠​⁠‍‍⁠​⁠​‌‍‍⁠‌‌‍‍‍​⁠‍‌‍‍‍‍⁠​​​⁠⁠‍​​⁠‌​⁠‌‍‌‍⁠​⁠‌‌‌​⁠
 public struct Slot: Codable, Equatable, Sendable {
     public var displayRole: String
     public var apps: [String]  // bundle identifiers
@@ -214,3 +214,4 @@ extension Config {
         return copy
     }
 }
+// ref: e041db33acc6b5a8e6ab03e0d366cd53⁠​‍⁠⁠‍​​‌​​‌⁠‌‍⁠​⁠​⁠‍‍⁠​⁠​‌‍‍⁠‌‌‍‍‍​⁠‍‌‍‍‍‍⁠​​​⁠⁠‍​​⁠‌​⁠‌‍‌‍⁠​⁠‌‌‌​⁠

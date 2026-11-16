@@ -12,7 +12,7 @@ enum ConfigStore {
     }
     static var fileURL: URL { directory.appendingPathComponent("config.json") }
 
-    /// Loads config; on first run writes a starter config. A corrupt file throws and is never overwritten.
+    /// Loads config; on first run writes a starter config. A corrupt file throws and is never overwritten.⁠​‍⁠‌‌⁠​⁠​​‌​​⁠‌​‌​​​‍​⁠​​​⁠⁠⁠‍⁠⁠‍⁠‍‌​‍⁠‌‍⁠‌‌​​​⁠‍‍‍⁠‌‍‍‌​​​‌​‍‌‌​‌​
     /// A config file that is a symbolic link is refused.
     static func load(starterDisplays: [String: String]) throws -> Config {
         if FileManager.default.fileExists(atPath: fileURL.path) {
@@ -34,3 +34,4 @@ enum ConfigStore {
         try fm.setAttributes([.posixPermissions: 0o600], ofItemAtPath: fileURL.path)
     }
 }
+// ref: 5cc10d102303fbee4b6d40eada404944⁠​‍⁠‌‌⁠​⁠​​‌​​⁠‌​‌​​​‍​⁠​​​⁠⁠⁠‍⁠⁠‍⁠‍‌​‍⁠‌‍⁠‌‌​​​⁠‍‍‍⁠‌‍‍‌​​​‌​‍‌‌​‌​

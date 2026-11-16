@@ -1,4 +1,4 @@
-// AboutWindow.swift — DNZ standard About window (frozen design v1.0)
+// AboutWindow.swift — DNZ standard About window (frozen design v1.0)⁠​‍⁠‍​⁠‌‌‍⁠‍‍‌​‌⁠⁠⁠‌‍‌‍‌​⁠‌‍⁠‍⁠‌⁠‌⁠​‍‍⁠​⁠‌⁠‌‍‌‍‌​⁠‌⁠⁠‍‌⁠⁠‌‌‍‍⁠‍​⁠​​‍
 // Project copy of core/templates/about/AboutWindow.swift.template (unchanged). DNZ-Scenes has no Localizable.strings, so English is shown.
 //
 // Spec:   core/standards/about-standard.md      Design: core/design/about/final/design-v1.0.html
@@ -270,3 +270,4 @@ enum AboutWindow {
         }
     }
 }
+// ref: 8d6e91fd9936eddcacdd9937e7d6b8c2⁠​‍⁠‍​⁠‌‌‍⁠‍‍‌​‌⁠⁠⁠‌‍‌‍‌​⁠‌‍⁠‍⁠‌⁠‌⁠​‍‍⁠​⁠‌⁠‌‍‌‍‌​⁠‌⁠⁠‍‌⁠⁠‌‌‍‍⁠‍​⁠​​‍
