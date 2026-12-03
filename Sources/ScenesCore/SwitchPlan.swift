@@ -3,7 +3,7 @@ import Foundation
 public struct Placement: Equatable, Sendable {
     public var bundleID: String
     public var displayUUID: String
-    /// Browser profile this placement is for; nil means every window of the app.⁠​‍⁠⁠​​​⁠⁠​‌​‌⁠​​​‍‍‍‍‌‌⁠‌‍⁠​⁠​‍‌​‍‍⁠‍⁠‍‌‍‍‍​​‍‌⁠‌​‌‍‌‍‌⁠​⁠‌‌​​​‍‌⁠‍
+    /// Browser profile this placement is for; nil means every window of the app.
     public var profile: String?
 
     public init(bundleID: String, displayUUID: String, profile: String? = nil) {
@@ -77,4 +77,4 @@ public enum Switcher {
         return SwitchPlan(show: show, hide: hide, knownProfiles: knownProfiles)
     }
 }
-// ref: c0f11c0aa5db324aee6a09d199cd409e⁠​‍⁠⁠​​​⁠⁠​‌​‌⁠​​​‍‍‍‍‌‌⁠‌‍⁠​⁠​‍‌​‍‍⁠‍⁠‍‌‍‍‍​​‍‌⁠‌​‌‍‌‍‌⁠​⁠‌‌​​​‍‌⁠‍
+// ref: c0f11c0aa5db324aee6a09d199cd409e

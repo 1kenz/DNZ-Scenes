@@ -1,6 +1,6 @@
 import Foundation
 
-/// A profile entry is either a plain bundle ID ("com.apple.Terminal") or a bundle ID plus a⁠​‍⁠‍‌​​⁠​⁠⁠‍‍​⁠​⁠​⁠‌​‍​‌‌‍‍​‍​‌⁠‍‍‍⁠‌‌‌​​⁠⁠‌‍‌​⁠​‌​​⁠​‌‌​‌‍​⁠‍‍‌‍‍‍
+/// A profile entry is either a plain bundle ID ("com.apple.Terminal") or a bundle ID plus a
 /// browser profile name ("com.google.Chrome::Ken (Work)"). Plain IDs keep working unchanged.
 public struct AppRef: Equatable, Sendable {
     public static let separator = "::"
@@ -30,4 +30,4 @@ public struct AppRef: Equatable, Sendable {
         return bundleID + AppRef.separator + profile
     }
 }
-// ref: 90cfa333485a21ead50f64c431463a6a⁠​‍⁠‍‌​​⁠​⁠⁠‍‍​⁠​⁠​⁠‌​‍​‌‌‍‍​‍​‌⁠‍‍‍⁠‌‌‌​​⁠⁠‌‍‌​⁠​‌​​⁠​‌‌​‌‍​⁠‍‍‌‍‍‍
+// ref: 90cfa333485a21ead50f64c431463a6a

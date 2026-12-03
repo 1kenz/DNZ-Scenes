@@ -1,4 +1,4 @@
-// swift-tools-version:5.9⁠​‍⁠⁠⁠⁠⁠​⁠‌⁠‌‌​​‌⁠‌‍‍‌⁠‍‌​‍​⁠​‍‍​‌​‌⁠⁠​‍​⁠‍‌‌‌​⁠‍‌​‌‍​⁠‍​‍​‍‍⁠‌‍⁠​​⁠
+// swift-tools-version:5.9
 import PackageDescription
 
 let package = Package(
@@ -16,4 +16,4 @@ let package = Package(
         .executableTarget(name: "ScenesCoreChecks", dependencies: ["ScenesCore"])
     ]
 )
-// ref: ff3750769e48ca11f23953918e22b6c3⁠​‍⁠⁠⁠⁠⁠​⁠‌⁠‌‌​​‌⁠‌‍‍‌⁠‍‌​‍​⁠​‍‍​‌​‌⁠⁠​‍​⁠‍‌‌‌​⁠‍‌​‌‍​⁠‍​‍​‍‍⁠‌‍⁠​​⁠
+// ref: ff3750769e48ca11f23953918e22b6c3

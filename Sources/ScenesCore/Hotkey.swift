@@ -1,6 +1,6 @@
 import Foundation
 
-/// Parsed form of "ctrl+opt+1". Requires at least one modifier and a single digit key.⁠​‍⁠​​‌‍​⁠‍‌​‌⁠​​⁠‍​‍‌​‍⁠‍‍‌​‍​‍‌⁠⁠‍‌‍​⁠​​‍‌‌‌⁠​​⁠⁠​‌​‍⁠​⁠​⁠​‍⁠​​‍‍‍
+/// Parsed form of "ctrl+opt+1". Requires at least one modifier and a single digit key.
 public struct HotkeySpec: Equatable, Sendable {
     public var control = false
     public var option = false
@@ -31,4 +31,4 @@ public struct HotkeySpec: Equatable, Sendable {
         return spec
     }
 }
-// ref: 06391c3892e9227e63095c3c4b332c2a⁠​‍⁠​​‌‍​⁠‍‌​‌⁠​​⁠‍​‍‌​‍⁠‍‍‌​‍​‍‌⁠⁠‍‌‍​⁠​​‍‌‌‌⁠​​⁠⁠​‌​‍⁠​⁠​⁠​‍⁠​​‍‍‍
+// ref: 06391c3892e9227e63095c3c4b332c2a

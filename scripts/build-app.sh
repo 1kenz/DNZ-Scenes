@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds build/DNZ-Scenes.app (menu bar app, ad-hoc signed).⁠​‍⁠‍‌⁠‌​‌​​​​‌‌​⁠‍‌​‌‌‌​‍⁠⁠‍‍​‌‍⁠‌‌⁠⁠​‍​⁠‍‌‌​⁠‍‍‍⁠‌⁠​⁠⁠⁠‌‌​⁠⁠‍⁠⁠⁠​⁠
+# Builds build/DNZ-Scenes.app (menu bar app, ad-hoc signed).
 # Note: ad-hoc signing changes identity on each build, so macOS may ask you to
 # re-grant the Accessibility permission after a rebuild.
 set -euo pipefail
@@ -72,4 +72,4 @@ if [ "$SIGN_ID" = "-" ]; then
 fi
 echo "Built $APP"
 echo "Run: open $APP"
-# ref: 9d100539152fa1b5f2394eadcfd4fbf3⁠​‍⁠‍‌⁠‌​‌​​​​‌‌​⁠‍‌​‌‌‌​‍⁠⁠‍‍​‌‍⁠‌‌⁠⁠​‍​⁠‍‌‌​⁠‍‍‍⁠‌⁠​⁠⁠⁠‌‌​⁠⁠‍⁠⁠⁠​⁠
+# ref: 9d100539152fa1b5f2394eadcfd4fbf3

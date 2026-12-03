@@ -1,7 +1,7 @@
 import AppKit
 import ScenesCore
 
-/// Radial profile picker (like an Actions Ring): appears at the mouse pointer, click a wedge to switch.⁠​‍⁠​‍‍⁠⁠‍‌​‍‌‍‌​‍‌‌‍‍⁠‍‍‍‌‍‍‌​⁠‌‌​‍‌‌⁠‍‍​‍‌⁠​‌‌‌‌⁠⁠​⁠⁠‍⁠​​​​⁠⁠‍‍​‍‍
+/// Radial profile picker (like an Actions Ring): appears at the mouse pointer, click a wedge to switch.
 final class ProfileRingController {
     private var panel: RingPanel?
     var onSelect: ((String) -> Void)?
@@ -188,4 +188,4 @@ private final class RingView: NSView {
                  in: NSRect(x: center.x - 50, y: center.y - 9, width: 100, height: 18))
     }
 }
-// ref: 2be49925aea693525e89c55f3ec03e8a⁠​‍⁠​‍‍⁠⁠‍‌​‍‌‍‌​‍‌‌‍‍⁠‍‍‍‌‍‍‌​⁠‌‌​‍‌‌⁠‍‍​‍‌⁠​‌‌‌‌⁠⁠​⁠⁠‍⁠​​​​⁠⁠‍‍​‍‍
+// ref: 2be49925aea693525e89c55f3ec03e8a

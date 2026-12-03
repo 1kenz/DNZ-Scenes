@@ -1,4 +1,4 @@
-# ADR-0001: Own virtual workspaces via Accessibility API, no native Spaces automation⁠​‍⁠​‌⁠​‍⁠‌‍⁠​​‌‌​‍⁠​​‍​​‍‍‌⁠⁠​‌​⁠⁠⁠​‌​‌⁠​​‍‌⁠‌​⁠⁠‌​⁠⁠‌​‌⁠‍⁠​​⁠⁠​‍‌​
+# ADR-0001: Own virtual workspaces via Accessibility API, no native Spaces automation
 
 - **Tarih:** 2026-10-28
 - **Durum:** Önerildi
@@ -32,4 +32,4 @@ Option 2. Swift + AppKit menu bar app; decision logic in a pure `ScenesCore` lib
 | Etki | Yüksek |
 | Özet | DNZ-Scenes manages its own workspaces with public APIs (Accessibility, NSWorkspace) instead of automating native Spaces, avoiding private API breakage and SIP changes. |
 | İlgili ADR'ler | — |
-<!-- ref: 1cb6c14b0829f13f11c274f4f47b0f24⁠​‍⁠​‌⁠​‍⁠‌‍⁠​​‌‌​‍⁠​​‍​​‍‍‌⁠⁠​‌​⁠⁠⁠​‌​‌⁠​​‍‌⁠‌​⁠⁠‌​⁠⁠‌​‌⁠‍⁠​​⁠⁠​‍‌​ -->
+<!-- ref: 1cb6c14b0829f13f11c274f4f47b0f24 -->

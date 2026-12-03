@@ -31,7 +31,7 @@ let config = Config(
     ])
 let all = ["UUID-L", "UUID-R", "UUID-M"]
 
-// --- Switcher ---⁠​‍⁠‍​‌‍‍⁠‍⁠‍‍‍​‌​‌​‌‍‌⁠‍⁠​⁠‌‌⁠⁠⁠​​‍​​‍⁠‍‍⁠‍​‍⁠‍​‌‌⁠‌⁠‌‌​​​⁠​‌‌​‌​​‌
+// --- Switcher ---
 let p1 = try? Switcher.plan(config: config, target: "work1", runningApps: [], availableDisplays: all)
 check("shows target apps on their displays", p1?.show == [
     Placement(bundleID: "com.apple.Terminal", displayUUID: "UUID-L"),
@@ -191,4 +191,4 @@ check("hideOthers off: apps owned by other profiles are still hidden",
 
 print("\n\(total - failures)/\(total) checks passed")
 exit(failures == 0 ? 0 : 1)
-// ref: 86bba84467b35fc20bae2e1775031441⁠​‍⁠‍​‌‍‍⁠‍⁠‍‍‍​‌​‌​‌‍‌⁠‍⁠​⁠‌‌⁠⁠⁠​​‍​​‍⁠‍‍⁠‍​‍⁠‍​‌‌⁠‌⁠‌‌​​​⁠​‌‌​‌​​‌
+// ref: 86bba84467b35fc20bae2e1775031441

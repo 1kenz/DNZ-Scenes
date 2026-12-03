@@ -9,4 +9,4 @@ repos:
       - id: trailing-whitespace
       - id: end-of-file-fixer
       - id: check-merge-conflict
-# ref: 5b35dc2004be4e8eb9c03d46582e6a08⁠​‍⁠‌‌‍⁠​⁠‌‌⁠‌⁠​​‍​​​​‌​‍⁠⁠‍‌​⁠‍‍​⁠‍‍⁠‍‌⁠​​​​⁠⁠‌‌​‌‍‌‌‍​​‍⁠‍‌‍‍‍​​‍​
+# ref: 5b35dc2004be4e8eb9c03d46582e6a08

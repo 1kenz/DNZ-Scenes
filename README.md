@@ -1,4 +1,4 @@
-# DNZ-Scenes⁠​‍⁠​⁠​⁠​​⁠‍​‌‍⁠​​‍‍‌‍​​​‌‍​⁠‌‌‌⁠‌‌⁠‍‌‍‌‌​⁠‍‌​​‍‌‍‍⁠​​​‌⁠‌‍‌​​⁠‌‍‍⁠⁠
+# DNZ-Scenes
 
 **One hotkey, three screens, one profile.** DNZ-Scenes is a macOS menu bar app that switches your whole multi-monitor setup between named profiles (work, learning, leisure...). Each profile pins apps to screens, switches the wallpaper and has its own shortcut.
 
@@ -75,4 +75,4 @@ Architecture decision: `docs/adr/ADR-0001-initial-architecture.md`. Security not
 
 ## License
 [MIT](LICENSE)
-<!-- ref: 330e1b0a6018d5d7994e426b01d90daf⁠​‍⁠​⁠​⁠​​⁠‍​‌‍⁠​​‍‍‌‍​​​‌‍​⁠‌‌‌⁠‌‌⁠‍‌‍‌‌​⁠‍‌​​‍‌‍‍⁠​​​‌⁠‌‍‌​​⁠‌‍‍⁠⁠ -->
+<!-- ref: 330e1b0a6018d5d7994e426b01d90daf -->

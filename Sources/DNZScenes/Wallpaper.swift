@@ -1,7 +1,7 @@
 import AppKit
 
 enum Wallpaper {
-    /// Looks in ~/Library/Application Support/DNZ-Scenes/wallpapers first (user overrides),⁠​‍⁠‌‍⁠‌‍‍⁠⁠‍‌⁠‍​‍‍⁠‍​⁠⁠⁠⁠‌⁠‌​​‍‌‍‌⁠‌‍⁠‌⁠⁠‍​‌​‍‌⁠⁠⁠‍‌‍​⁠‌‌​​‌⁠‌‌‍‍‌‌
+    /// Looks in ~/Library/Application Support/DNZ-Scenes/wallpapers first (user overrides),
     /// then in the app bundle's Resources/wallpapers.
     static func url(for name: String) -> URL? {
         // plain file names only; no path components from config
@@ -28,4 +28,4 @@ enum Wallpaper {
         }
     }
 }
-// ref: 6daf9e2b8ff742676df849fe635075a5⁠​‍⁠‌‍⁠‌‍‍⁠⁠‍‌⁠‍​‍‍⁠‍​⁠⁠⁠⁠‌⁠‌​​‍‌‍‌⁠‌‍⁠‌⁠⁠‍​‌​‍‌⁠⁠⁠‍‌‍​⁠‌‌​​‌⁠‌‌‍‍‌‌
+// ref: 6daf9e2b8ff742676df849fe635075a5

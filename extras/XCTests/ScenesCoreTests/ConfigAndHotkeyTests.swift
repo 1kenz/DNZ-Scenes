@@ -34,4 +34,4 @@ final class ConfigAndHotkeyTests: XCTestCase {
         XCTAssertEqual(c.settingSlots(contextID: "nope", appsByRole: ["x": ["y"]]), c)
     }
 }
-// ref: f0927335ef8f2e4db42f41b55d50c3d6⁠​‍⁠⁠⁠​​‍‌​‍‌⁠​⁠​⁠‌‌⁠‍⁠⁠‍​⁠⁠​‍⁠‍‌​⁠‌‍⁠‌​​‍⁠⁠‌​​‌‍⁠‌‌‌‌⁠‌‌‌​​⁠​​⁠⁠‌‌‍
+// ref: f0927335ef8f2e4db42f41b55d50c3d6
