@@ -321,6 +321,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         addItem(to: menu, "Reload Config", #selector(reloadConfig))
         addItem(to: menu, "Open Config Folder", #selector(openConfigFolder))
         menu.addItem(.separator())
+        let loginItem = NSMenuItem(title: "Launch at Login", action: #selector(toggleLaunchAtLogin), keyEquivalent: "")
+        loginItem.target = self
+        loginItem.state = LoginItem.isEnabled ? .on : .off
+        menu.addItem(loginItem)
+        menu.addItem(.separator())
         let trusted = WindowPlacer.isTrusted(prompt: false)
         addItem(to: menu, trusted ? "Accessibility: granted" : "Accessibility: not granted (open settings)",
                 #selector(openAccessibilitySettings))
@@ -415,6 +420,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
     @objc private func openConfigFolder() {
         NSWorkspace.shared.open(ConfigStore.directory)
+    }
+
+    @objc private func toggleLaunchAtLogin() {
+        if let failure = LoginItem.setEnabled(!LoginItem.isEnabled) {
+            showAlert("Could not change Launch at Login", failure)
+        } else if LoginItem.needsApproval {
+            showAlert("Launch at Login", "Allow DNZ-Scenes in System Settings > General > Login Items.")
+            LoginItem.openSettings()
+        }
     }
 
     @objc private func openAccessibilitySettings() {
